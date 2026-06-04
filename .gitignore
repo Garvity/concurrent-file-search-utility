@@ -1,0 +1,14 @@
+# Build outputs
+out/
+*.class
+
+# JAR dependencies downloaded locally for testing
+lib/*.jar
+
+# IDE metadata
+.idea/
+.vscode/
+*.iml
+
+# OS metadata
+.DS_Store
