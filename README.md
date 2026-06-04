@@ -1,4 +1,4 @@
-# Multithreaded File Search Utility
+# Concurrent Multithreaded File Search Utility
 
 A concurrent directory scanner written in **Core Java** (no external frameworks).  
 It uses a fixed `ExecutorService` thread pool, lock-free concurrent data structures, NIO.2 file APIs, and recursive directory traversal to search a file system quickly and safely.
